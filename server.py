@@ -108,7 +108,11 @@ def close_task_tool(task_id) -> dict:
     task_id = str(task_id)
     return api.close_task(task_id)
 
+def main():
+    """Main entry point for the MCP server"""
+    print("Server initialized, starting now...", file=sys.stderr)
+    mcp.run(transport="stdio")
+
 # Start the server when this script is run directly
 if __name__ == "__main__":
-    print("Server initialized, starting now...", file=sys.stderr)
-    mcp.run()
+    main()

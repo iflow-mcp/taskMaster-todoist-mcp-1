@@ -1,9 +1,12 @@
 [tool.poetry]
-name = "todoist-mcp"
+name = "iflow-mcp_todoist-mcp"
 version = "0.1.0"
 description = ""
 authors = ["mingolladanieleS <danielemingolla98ta@gmail.com>"]
 readme = "README.md"
+
+[tool.poetry.scripts]
+todoist-mcp = "iflow_mcp_todoist_mcp.server:main"
 
 [tool.poetry.dependencies]
 python = "^3.10"
